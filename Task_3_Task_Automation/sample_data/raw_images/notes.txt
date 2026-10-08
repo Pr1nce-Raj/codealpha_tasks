@@ -1,0 +1,1 @@
+This is a text file that should NOT be moved by the JPG filter.
